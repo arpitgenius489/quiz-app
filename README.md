@@ -54,6 +54,7 @@ quiz-app/
 ## Screenshots
 
 Below are screenshots demonstrating all features of the app:
+<br><br>
 
 ![Question Example](screenshots/question.png)<br>
 A sample question with shuffled answer options and score display.
@@ -69,3 +70,6 @@ Feedback for a wrong answer, showing the correct answer.
 
 ![Quiz Results](screenshots/results.png)<br>
 The final results screen showing your total score and answer summary.
+
+![Complete Run](screenshots/complete-run.png)<br>
+A full run of the quiz app, showing multiple questions, answers, and the final results in one session.
