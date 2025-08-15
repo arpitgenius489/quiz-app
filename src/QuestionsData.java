@@ -1,0 +1,63 @@
+import java.util.*;
+
+public class QuestionsData {
+    public static List<QuizQuestion> getQuestions() {
+    List<QuizQuestion> questions = new ArrayList<>();
+    questions.add(new QuizQuestion("What is the capital of France?", Arrays.asList("Berlin", "London", "Paris", "Madrid"), 2, "Paris is also called the City of Light!"));
+    questions.add(new QuizQuestion("Who wrote 'Romeo and Juliet'?", Arrays.asList("William Shakespeare", "Charles Dickens", "Jane Austen", "Mark Twain"), 0, "Shakespeare wrote 39 plays in total!"));
+    questions.add(new QuizQuestion("What is the largest planet in our Solar System?", Arrays.asList("Earth", "Jupiter", "Mars", "Saturn"), 1, "Jupiter is so big it could fit 1,300 Earths inside!"));
+    questions.add(new QuizQuestion("Which element has the chemical symbol 'O'?", Arrays.asList("Gold", "Oxygen", "Osmium", "Oganesson"), 1, "Oxygen makes up about 21% of Earth's atmosphere."));
+    questions.add(new QuizQuestion("What year did the Titanic sink?", Arrays.asList("1912", "1905", "1920", "1898"), 0, "The Titanic sank on its maiden voyage in 1912."));
+    questions.add(new QuizQuestion("Who painted the Mona Lisa?", Arrays.asList("Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Claude Monet"), 2, "The Mona Lisa is displayed in the Louvre, Paris."));
+    questions.add(new QuizQuestion("What is the smallest prime number?", Arrays.asList("1", "2", "3", "5"), 1, "2 is the only even prime number."));
+    questions.add(new QuizQuestion("Which country is known as the Land of the Rising Sun?", Arrays.asList("China", "Japan", "Thailand", "South Korea"), 1, "Japan is called 'Nihon' or 'Nippon' in Japanese."));
+    questions.add(new QuizQuestion("What is the hardest natural substance?", Arrays.asList("Gold", "Iron", "Diamond", "Quartz"), 2, "Diamonds are used in cutting tools due to their hardness."));
+    questions.add(new QuizQuestion("Who discovered penicillin?", Arrays.asList("Marie Curie", "Alexander Fleming", "Isaac Newton", "Albert Einstein"), 1, "Fleming discovered penicillin in 1928."));
+    questions.add(new QuizQuestion("Which planet is known as the Red Planet?", Arrays.asList("Venus", "Mars", "Mercury", "Jupiter"), 1, "Mars appears red due to iron oxide on its surface."));
+    questions.add(new QuizQuestion("What is the largest mammal?", Arrays.asList("Elephant", "Blue Whale", "Giraffe", "Hippopotamus"), 1, "The blue whale can weigh up to 200 tons!"));
+    questions.add(new QuizQuestion("Who is the author of 'Harry Potter'?", Arrays.asList("J.K. Rowling", "J.R.R. Tolkien", "Stephen King", "Roald Dahl"), 0, "J.K. Rowling wrote 7 Harry Potter books."));
+    questions.add(new QuizQuestion("What is the boiling point of water at sea level?", Arrays.asList("90°C", "100°C", "80°C", "120°C"), 1, "Water boils at 100°C or 212°F at sea level."));
+    questions.add(new QuizQuestion("Which continent is the Sahara Desert located in?", Arrays.asList("Asia", "Africa", "Australia", "South America"), 1, "The Sahara is the largest hot desert in the world."));
+    questions.add(new QuizQuestion("What is the main language spoken in Brazil?", Arrays.asList("Spanish", "Portuguese", "French", "English"), 1, "Brazil is the largest Portuguese-speaking country."));
+    questions.add(new QuizQuestion("Who invented the telephone?", Arrays.asList("Alexander Graham Bell", "Thomas Edison", "Nikola Tesla", "Guglielmo Marconi"), 0, "Bell patented the telephone in 1876."));
+    questions.add(new QuizQuestion("What is the chemical symbol for gold?", Arrays.asList("Au", "Ag", "Gd", "Go"), 0, "'Au' comes from the Latin word 'Aurum'."));
+    questions.add(new QuizQuestion("Which ocean is the largest?", Arrays.asList("Atlantic", "Indian", "Pacific", "Arctic"), 2, "The Pacific Ocean covers more than 30% of Earth's surface."));
+    questions.add(new QuizQuestion("What is the tallest mountain in the world?", Arrays.asList("K2", "Mount Everest", "Kangchenjunga", "Lhotse"), 1, "Mount Everest is 8,848 meters tall."));
+    questions.add(new QuizQuestion("Who was the first man on the moon?", Arrays.asList("Buzz Aldrin", "Yuri Gagarin", "Neil Armstrong", "Michael Collins"), 2, "Neil Armstrong landed on the moon in 1969."));
+    questions.add(new QuizQuestion("What is the largest organ in the human body?", Arrays.asList("Heart", "Liver", "Skin", "Lungs"), 2, "Skin is the body's largest organ by area and weight."));
+    questions.add(new QuizQuestion("Which gas do plants absorb from the atmosphere?", Arrays.asList("Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"), 2, "Plants use CO2 for photosynthesis."));
+    questions.add(new QuizQuestion("Who is known as the Father of Computers?", Arrays.asList("Charles Babbage", "Alan Turing", "Bill Gates", "Steve Jobs"), 0, "Charles Babbage designed the first mechanical computer."));
+    questions.add(new QuizQuestion("What is the currency of Japan?", Arrays.asList("Yen", "Won", "Dollar", "Euro"), 0, "The Japanese Yen is one of the most traded currencies."));
+    questions.add(new QuizQuestion("Which country gifted the Statue of Liberty to the USA?", Arrays.asList("France", "England", "Germany", "Italy"), 0, "France gifted the Statue of Liberty in 1886."));
+    questions.add(new QuizQuestion("What is the process by which plants make food?", Arrays.asList("Respiration", "Photosynthesis", "Transpiration", "Fermentation"), 1, "Photosynthesis uses sunlight to make food."));
+    questions.add(new QuizQuestion("Who painted the ceiling of the Sistine Chapel?", Arrays.asList("Michelangelo", "Raphael", "Donatello", "Leonardo da Vinci"), 0, "Michelangelo painted it between 1508 and 1512."));
+    questions.add(new QuizQuestion("What is the largest land animal?", Arrays.asList("Giraffe", "African Elephant", "Rhinoceros", "Hippopotamus"), 1, "The African elephant can weigh up to 6,000 kg."));
+    questions.add(new QuizQuestion("Which planet is closest to the sun?", Arrays.asList("Venus", "Mercury", "Earth", "Mars"), 1, "Mercury has no atmosphere to retain heat."));
+    questions.add(new QuizQuestion("Who wrote 'The Odyssey'?", Arrays.asList("Homer", "Virgil", "Sophocles", "Plato"), 0, "Homer also wrote 'The Iliad'."));
+    questions.add(new QuizQuestion("What is the main ingredient in guacamole?", Arrays.asList("Tomato", "Avocado", "Onion", "Pepper"), 1, "Avocados are rich in healthy fats."));
+    questions.add(new QuizQuestion("Which blood type is known as the universal donor?", Arrays.asList("A", "B", "O negative", "AB"), 2, "O negative blood can be given to anyone."));
+    questions.add(new QuizQuestion("What is the capital of Australia?", Arrays.asList("Sydney", "Melbourne", "Canberra", "Perth"), 2, "Canberra was selected as a compromise between Sydney and Melbourne."));
+    questions.add(new QuizQuestion("Who invented the light bulb?", Arrays.asList("Thomas Edison", "Nikola Tesla", "James Watt", "Benjamin Franklin"), 0, "Edison improved the light bulb in 1879."));
+    questions.add(new QuizQuestion("Which is the longest river in the world?", Arrays.asList("Amazon", "Nile", "Yangtze", "Mississippi"), 1, "The Nile is about 6,650 km long."));
+    questions.add(new QuizQuestion("What is the freezing point of water?", Arrays.asList("0°C", "32°C", "100°C", "-10°C"), 0, "Water freezes at 0°C or 32°F."));
+    questions.add(new QuizQuestion("Who is the Greek god of the sea?", Arrays.asList("Zeus", "Poseidon", "Hades", "Apollo"), 1, "Poseidon is often depicted with a trident."));
+    questions.add(new QuizQuestion("What is the largest island in the world?", Arrays.asList("Greenland", "Australia", "Borneo", "Madagascar"), 0, "Greenland is the world's largest island that is not a continent."));
+    questions.add(new QuizQuestion("Which country has the most population?", Arrays.asList("USA", "India", "China", "Russia"), 2, "China has over 1.4 billion people."));
+    questions.add(new QuizQuestion("Who discovered gravity?", Arrays.asList("Isaac Newton", "Albert Einstein", "Galileo Galilei", "Stephen Hawking"), 0, "Newton formulated the law of universal gravitation."));
+    questions.add(new QuizQuestion("What is the main gas found in the air we breathe?", Arrays.asList("Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"), 1, "Nitrogen makes up about 78% of Earth's atmosphere."));
+    questions.add(new QuizQuestion("Which instrument measures atmospheric pressure?", Arrays.asList("Thermometer", "Barometer", "Hygrometer", "Anemometer"), 1, "A barometer measures air pressure."));
+    questions.add(new QuizQuestion("Who is the founder of Microsoft?", Arrays.asList("Steve Jobs", "Bill Gates", "Mark Zuckerberg", "Larry Page"), 1, "Bill Gates founded Microsoft in 1975."));
+    questions.add(new QuizQuestion("What is the capital of Canada?", Arrays.asList("Toronto", "Ottawa", "Vancouver", "Montreal"), 1, "Ottawa is in the province of Ontario."));
+    questions.add(new QuizQuestion("Which is the smallest continent?", Arrays.asList("Europe", "Australia", "Antarctica", "South America"), 1, "Australia is both a country and a continent."));
+    questions.add(new QuizQuestion("Who wrote 'Pride and Prejudice'?", Arrays.asList("Jane Austen", "Emily Brontë", "Charlotte Brontë", "George Eliot"), 0, "Jane Austen published it in 1813."));
+    questions.add(new QuizQuestion("What is the chemical symbol for sodium?", Arrays.asList("Na", "So", "S", "Sn"), 0, "'Na' comes from the Latin word 'Natrium'."));
+    questions.add(new QuizQuestion("Which animal is known as the King of the Jungle?", Arrays.asList("Tiger", "Lion", "Elephant", "Leopard"), 1, "Lions live in groups called prides."));
+    questions.add(new QuizQuestion("What is the largest ocean on Earth?", Arrays.asList("Atlantic", "Indian", "Pacific", "Arctic"), 2, "The Pacific Ocean is larger than all landmasses combined."));
+    questions.add(new QuizQuestion("Who was the first President of the United States?", Arrays.asList("Abraham Lincoln", "George Washington", "Thomas Jefferson", "John Adams"), 1, "George Washington served from 1789 to 1797."));
+    questions.add(new QuizQuestion("What is the main ingredient in traditional Japanese miso soup?", Arrays.asList("Tofu", "Miso paste", "Seaweed", "Rice"), 1, "Miso paste is made from fermented soybeans."));
+    questions.add(new QuizQuestion("Which planet has the most moons?", Arrays.asList("Jupiter", "Saturn", "Mars", "Neptune"), 1, "Saturn has over 80 known moons!"));
+    questions.add(new QuizQuestion("What is the capital of Italy?", Arrays.asList("Venice", "Rome", "Florence", "Milan"), 1, "Rome is known as the Eternal City."));
+    questions.add(new QuizQuestion("Who is the author of 'The Hobbit'?", Arrays.asList("J.K. Rowling", "J.R.R. Tolkien", "C.S. Lewis", "George R.R. Martin"), 1, "Tolkien also wrote 'The Lord of the Rings'."));
+    return questions;
+    }
+}

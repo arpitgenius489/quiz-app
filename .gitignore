@@ -1,0 +1,11 @@
+# Ignore compiled class files and build output
+bin/
+*.class
+
+# Ignore IDE/project files
+.classpath
+.project
+.settings/
+.vscode/
+*.iml
+.idea/
